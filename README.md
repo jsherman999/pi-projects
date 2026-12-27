@@ -8,7 +8,9 @@ Each project explains the idea with a simulation you can play with, shows how po
 
 ## Open it
 
-Download or clone this repository and double-click `index.html`. There is nothing to install. An internet connection is only used for the fonts and for links to other sites.
+**Use it online: https://jsherman999.github.io/pi-projects/**
+
+Or download this repository and double-click `index.html`. There is nothing to install. An internet connection is only used for the fonts and for links to other sites.
 
 Finished steps are remembered in your browser and are not sent anywhere.
 
